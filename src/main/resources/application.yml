@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/MdAhsan101/Quiz-Config-Properties.git
+          # Branch Name
+          default-label: master-config-server
+          # Optionally, you can define a search-path to locate configuration files by application name
+          # search-paths: '{application}'
