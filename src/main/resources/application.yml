@@ -10,6 +10,13 @@ spring:
         git:
           uri: https://github.com/MdAhsan101/Quiz-Config-Properties.git
           # Branch Name
-          default-label: master-config-server
+          default-label: docker-br
           # Optionally, you can define a search-path to locate configuration files by application name
           # search-paths: '{application}'
+      discovery:
+        enabled: true
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://service-registery-container:8761/eureka/
