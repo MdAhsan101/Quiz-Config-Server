@@ -19,4 +19,4 @@ spring:
 eureka:
   client:
     serviceUrl:
-      defaultZone: http://service-registery-container:8761/eureka/
+      defaultZone: http://quiz-service-registry-service:8761/eureka/
